@@ -1,0 +1,26 @@
+agent_id,agent_name,city,join_date,vehicle_type,agent_rating
+1,Neha Iyer,Chennai,2022-07-16 00:00:00,Bicycle,4.2
+2,Akhil Khan,Bengaluru,2023-03-18 00:00:00,Scooter,4.4
+3,Neha Das,Bengaluru,2022-06-02 00:00:00,Bicycle,3.7
+4,Meera Kurup,Kochi,2022-12-08 00:00:00,Scooter,4.5
+5,Priya Kurup,Mumbai,2024-07-12 00:00:00,Bicycle,4.6
+6,Akhil Menon,Thiruvananthapuram,2023-03-25 00:00:00,Bicycle,4.8
+7,Vivek Rao,Thiruvananthapuram,2022-05-31 00:00:00,Bike,3.6
+8,Aarav Nair,Thiruvananthapuram,2022-11-28 00:00:00,Scooter,4.2
+9,Varun Menon,Bengaluru,2022-02-22 00:00:00,Scooter,3.9
+10,Tara Rao,Mumbai,2023-03-10 00:00:00,Bicycle,4.7
+11,Fathima Khan,Bengaluru,2025-03-07 00:00:00,Bike,3.8
+12,Ishaan Kurup,Mumbai,2022-10-11 00:00:00,Bike,3.7
+13,Diya Iyer,Thiruvananthapuram,2025-08-27 00:00:00,Bike,4.1
+14,Priya Khan,Kochi,2025-06-21 00:00:00,Bicycle,4.9
+15,Rahul Menon,Bengaluru,2022-12-25 00:00:00,Bike,3.5
+16,Kavya Kurup,Chennai,2024-01-17 00:00:00,Bicycle,4.0
+17,Varun Thomas,Bengaluru,2022-03-04 00:00:00,Bicycle,5.0
+18,Priya Iyer,Chennai,2022-08-01 00:00:00,Scooter,4.5
+19,Meera Varma,Bengaluru,2025-06-02 00:00:00,Scooter,4.8
+20,Sneha Rao,Mumbai,2022-11-09 00:00:00,Scooter,4.1
+21,Priya Khan,Mumbai,2025-06-04 00:00:00,Bike,3.8
+22,Sneha Khan,Kochi,2022-01-31 00:00:00,Bicycle,4.4
+23,Vivek Rao,Kozhikode,2024-12-16 00:00:00,Scooter,3.9
+24,Akhil Das,Kochi,2025-05-25 00:00:00,Bike,4.5
+25,Ishaan Rao,Bengaluru,2022-05-13 00:00:00,Bicycle,3.7
